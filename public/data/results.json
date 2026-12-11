@@ -1,6 +1,46 @@
 {
   "history": [
     {
+      "time": "2026-12-11T10:44:30.106Z",
+      "checks": [
+        {
+          "id": "madagaskar-monitor",
+          "ok": true,
+          "status": 200,
+          "ms": 629,
+          "error": ""
+        },
+        {
+          "id": "lebron",
+          "ok": true,
+          "status": 200,
+          "ms": 139,
+          "error": ""
+        },
+        {
+          "id": "desai-monitor",
+          "ok": true,
+          "status": 200,
+          "ms": 148,
+          "error": ""
+        },
+        {
+          "id": "chromasync",
+          "ok": true,
+          "status": 200,
+          "ms": 125,
+          "error": ""
+        },
+        {
+          "id": "vysota",
+          "ok": true,
+          "status": 200,
+          "ms": 157,
+          "error": ""
+        }
+      ]
+    },
+    {
       "time": "2026-12-10T09:08:53.097Z",
       "checks": [
         {
