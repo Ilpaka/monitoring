@@ -1,6 +1,46 @@
 {
   "history": [
     {
+      "time": "2026-12-14T09:17:16.523Z",
+      "checks": [
+        {
+          "id": "madagaskar-monitor",
+          "ok": true,
+          "status": 200,
+          "ms": 247,
+          "error": ""
+        },
+        {
+          "id": "lebron",
+          "ok": true,
+          "status": 200,
+          "ms": 147,
+          "error": ""
+        },
+        {
+          "id": "desai-monitor",
+          "ok": true,
+          "status": 200,
+          "ms": 154,
+          "error": ""
+        },
+        {
+          "id": "chromasync",
+          "ok": true,
+          "status": 200,
+          "ms": 129,
+          "error": ""
+        },
+        {
+          "id": "vysota",
+          "ok": true,
+          "status": 200,
+          "ms": 154,
+          "error": ""
+        }
+      ]
+    },
+    {
       "time": "2026-12-13T08:56:30.117Z",
       "checks": [
         {
@@ -1156,46 +1196,6 @@
           "ok": true,
           "status": 200,
           "ms": 121,
-          "error": ""
-        }
-      ]
-    },
-    {
-      "time": "2026-11-19T14:06:15.243Z",
-      "checks": [
-        {
-          "id": "git",
-          "ok": true,
-          "status": 200,
-          "ms": 391,
-          "error": ""
-        },
-        {
-          "id": "mongodb",
-          "ok": true,
-          "status": 200,
-          "ms": 192,
-          "error": ""
-        },
-        {
-          "id": "english",
-          "ok": true,
-          "status": 200,
-          "ms": 142,
-          "error": ""
-        },
-        {
-          "id": "sysprog",
-          "ok": true,
-          "status": 200,
-          "ms": 282,
-          "error": ""
-        },
-        {
-          "id": "sphinx",
-          "ok": true,
-          "status": 200,
-          "ms": 339,
           "error": ""
         }
       ]
