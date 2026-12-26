@@ -1,6 +1,46 @@
 {
   "history": [
     {
+      "time": "2026-12-26T00:45:59.576Z",
+      "checks": [
+        {
+          "id": "madagaskar-monitor",
+          "ok": true,
+          "status": 200,
+          "ms": 172,
+          "error": ""
+        },
+        {
+          "id": "lebron",
+          "ok": true,
+          "status": 200,
+          "ms": 94,
+          "error": ""
+        },
+        {
+          "id": "desai-monitor",
+          "ok": true,
+          "status": 200,
+          "ms": 91,
+          "error": ""
+        },
+        {
+          "id": "chromasync",
+          "ok": true,
+          "status": 200,
+          "ms": 71,
+          "error": ""
+        },
+        {
+          "id": "vysota",
+          "ok": true,
+          "status": 200,
+          "ms": 85,
+          "error": ""
+        }
+      ]
+    },
+    {
       "time": "2026-12-25T00:58:46.294Z",
       "checks": [
         {
@@ -1156,46 +1196,6 @@
           "ok": true,
           "status": 200,
           "ms": 399,
-          "error": ""
-        }
-      ]
-    },
-    {
-      "time": "2026-11-26T03:19:15.871Z",
-      "checks": [
-        {
-          "id": "madagaskar-monitor",
-          "ok": true,
-          "status": 200,
-          "ms": 234,
-          "error": ""
-        },
-        {
-          "id": "lebron",
-          "ok": true,
-          "status": 200,
-          "ms": 89,
-          "error": ""
-        },
-        {
-          "id": "desai-monitor",
-          "ok": true,
-          "status": 200,
-          "ms": 141,
-          "error": ""
-        },
-        {
-          "id": "chromasync",
-          "ok": true,
-          "status": 200,
-          "ms": 68,
-          "error": ""
-        },
-        {
-          "id": "vysota",
-          "ok": true,
-          "status": 200,
-          "ms": 91,
           "error": ""
         }
       ]
